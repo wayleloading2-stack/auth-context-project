@@ -6,7 +6,7 @@ export function readSaved(key, fallback) {
 }
 
 export function save(key, value) {
-  try { localStorage.setItem(prefix + key, JSON.stringify(value)); } catch { /* Состояние доступно до перезагрузки. */ }
+  try { localStorage.setItem(prefix + key, JSON.stringify(value)); } catch {}
 }
 
 export async function api(endpoint, { method = 'GET', token, data, signal } = {}) {

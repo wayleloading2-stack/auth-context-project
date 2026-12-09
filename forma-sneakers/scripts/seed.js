@@ -22,7 +22,6 @@ async function seed() {
     console.log('В каталог добавлены четыре демонстрационные модели.');
   } catch (error) {
     await Promise.all(products.map(p => unlink(path.join(filesDir,p.image))));
-    // Другой процесс подготовки мог первым записать тот же каталог.
     if (error.code !== 'P2002' || !await prisma.user.findUnique({ where: { email } })) throw error;
   }
 }

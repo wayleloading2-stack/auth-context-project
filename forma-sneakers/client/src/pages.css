@@ -1,4 +1,3 @@
-/* Shared screens pick up the typography, surfaces and accent of each storefront. */
 [hidden] { display: none !important; }
 #page-view { box-sizing: border-box; width: min(1180px, 91%); min-height: 62vh; margin: 0 auto; padding: 36px 0 82px; color: var(--ink); }
 #page-view:focus { outline: none; }
