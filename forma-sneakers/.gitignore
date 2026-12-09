@@ -1,0 +1,6 @@
+/node_modules/
+/.env
+/files/
+/prisma/*.db
+/prisma/*.db-*
+/client/dist/
